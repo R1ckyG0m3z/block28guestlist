@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, Verdana, Geneva, Tahoma, sans-serif;
+  background: white;
+}
+
+#root {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background: white;
+  padding: 1rem;
+}
+
+article,
+main {
+  display: grid;
+  gap: 1ch;
+}
+
+h1 {
+  display: grid;
+  place-items: center;
+  margin-bottom: 1rem;
+}
+
+td {
+  padding: 1ch;
+}

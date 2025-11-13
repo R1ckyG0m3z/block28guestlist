@@ -1,0 +1,17 @@
+.guest-header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.guest-name {
+  margin: 0;
+  font-size: 3vh;
+  font-weight: 800;
+  color: black;
+}
+
+.guest-job {
+  color: gray;
+  font-size: 1vh;
+}
